@@ -1,0 +1,13 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --rose: #F2A7B8;
+  --rose-dark: #C0586E;
+  --rose-light: #FDE8EE;
+  --cream: #FDF6F0;
+  --brown: #3B1F1F;
+  --brown-mid: #7A4040;
+  --text: #2E1A1A;
+  --muted: #9B7070;
+}
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; }
