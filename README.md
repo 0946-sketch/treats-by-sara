@@ -1,16 +1,34 @@
-# React + Vite
+# Treats by Sara 🍫🌀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack website for **Treats by Sara**, a home bakery based in Hyderabad, India, specialising in freshly baked cinnamon rolls and brownies.
 
-Currently, two official plugins are available:
+## 🌐 Live URLs
+- **Frontend:** https://treats-by-sara.vercel.app
+- **Backend API:** https://treats-by-sara-backend.onrender.com
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- **Frontend:** React + Vite, CSS
+- **Backend:** Node.js + Express
+- **Database:** MongoDB Atlas
+- **Deployment:** Vercel (frontend), Render (backend)
 
-## React Compiler
+## 📦 Features
+- Responsive one-page website
+- Auto-rotating image carousel for menu items
+- Real menu with actual pricing
+- Order via Instagram DM
+- REST API with 3 endpoints
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🔌 API Endpoints
+- `GET /api/menu` — Returns menu items and pricing
+- `GET /api/testimonials` — Returns customer reviews
+- `POST /api/contact` — Saves order requests to database
 
-## Expanding the ESLint configuration
+## 🚀 Run Locally
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 👩‍💻 Built by
+Rida — AI Engineer Intern at Neurostack Tech
